@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LexerTestProj", "LexerTestProj\LexerTestProj.csproj", "{C7477D30-0394-4A12-B003-C0BD918EC3B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LexicalAnalyzer.Tests", "LexicalAnalyzer.Tests\LexicalAnalyzer.Tests.csproj", "{16F40089-D665-4432-AEC8-18B83CFE8B9E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C7477D30-0394-4A12-B003-C0BD918EC3B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7477D30-0394-4A12-B003-C0BD918EC3B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7477D30-0394-4A12-B003-C0BD918EC3B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7477D30-0394-4A12-B003-C0BD918EC3B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16F40089-D665-4432-AEC8-18B83CFE8B9E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16F40089-D665-4432-AEC8-18B83CFE8B9E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16F40089-D665-4432-AEC8-18B83CFE8B9E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16F40089-D665-4432-AEC8-18B83CFE8B9E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DECA2D14-2965-482C-A61A-3ECA54B72258}
+	EndGlobalSection
+EndGlobal
