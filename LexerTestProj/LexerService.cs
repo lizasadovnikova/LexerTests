@@ -39,13 +39,22 @@ namespace LexerTestProj
         private bool IsHex(char c) => (c >= '0' && c <= '9') || (c >= 'A' && c <= 'F') || (c >= 'a' && c <= 'f');
         private bool IsOct(char c) => c >= '0' && c <= '7';
 
+        private readonly IFileReader _fileReader;
+
+        public LexerService(IFileReader fileReader)
+        {
+            _fileReader = fileReader;
+        }
+
         public List<Token> AnalyzeFile(string filePath)
         {
-            if (!File.Exists(filePath))
+            if (!_fileReader.Exists(filePath))
             {
                 throw new FileNotFoundException("Файл з кодом не знайдено", filePath);
             }
-            return AnalyzeSource(File.ReadAllText(filePath));
+
+            string code = _fileReader.ReadAllText(filePath);
+            return AnalyzeSource(code);
         }
 
         public List<Token> AnalyzeSource(string src)

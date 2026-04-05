@@ -1,8 +1,8 @@
 ﻿using LexerTestProj;
 using System;
 
-var lexer = new LexerService();
-
+var fileReader = new PhysicalFileReader();
+var lexer = new LexerService(fileReader);
 var tokens = lexer.AnalyzeFile("sample.vb");
 
 foreach (var t in tokens)

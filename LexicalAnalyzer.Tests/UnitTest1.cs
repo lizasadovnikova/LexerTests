@@ -1,8 +1,8 @@
-﻿using LexerTestProj;
-using System;
+﻿using System;
 using System.IO;
 using System.Linq;
 using Xunit;
+using LexerTestProj;
 
 namespace LexicalAnalyzer.Tests
 {
@@ -12,7 +12,7 @@ namespace LexicalAnalyzer.Tests
 
         public LexerFixture()
         {
-            Lexer = new LexerService();
+            Lexer = new LexerService(new PhysicalFileReader());
         }
 
         public void Dispose()
